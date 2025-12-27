@@ -223,7 +223,3 @@ toon data.json --keyFolding safe --delimiter "\t" --stats -o output.toon
 - [@toon-format/toon](https://www.npmjs.com/package/@toon-format/toon) - JavaScript/TypeScript library
 - [Full specification](https://github.com/toon-format/spec) - Complete format documentation
 - [Website](https://toonformat.dev) - Interactive examples and guides
-
-## License
-
-[MIT](https://github.com/toon-format/toon/blob/main/LICENSE) License © 2025-PRESENT [Johann Schopplich](https://github.com/johannschopplich)
